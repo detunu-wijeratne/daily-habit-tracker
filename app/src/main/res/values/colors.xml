@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Habita Primary Palette -->
+    <color name="primary">#5F33E1</color>
+    <color name="secondary">#2CC069</color>
+    <color name="primary_light">#EDE8FD</color>
+    <color name="splash_orange">#F57C00</color>
+    <!-- Text Colors -->
+    <color name="text_primary">#0D0E10</color>
+    <color name="text_secondary">#878787</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Background Colors -->
+    <color name="background_main">#FFFFFF</color>
+    <color name="background_light_gray">#F8F9FA</color>
+    <color name="stroke_color">#E3E3E3</color>
+
+    <!-- System & State Colors -->
+    <color name="success">#2CC069</color>
+    <color name="warning">#FFB800</color>
+    <color name="error">#E13333</color>
+
+    <!-- Default Black and White -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="orange_light">#FFB74D</color>
+    <color name="orange_dark">#F57C00</color>
+    <color name="green_light_bg">#E0F2F1</color>
+    <color name="green_checkbox">#4DB6AC</color>
+    <color name="fab_color">#4CAF50</color>
+    <color name="home_background">#F5F5F5</color>
+</resources>
